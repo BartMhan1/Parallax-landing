@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <title>PARALLAX® — Digital experiences that move</title>
+  <meta name="description" content="An interactive creative technology studio landing page.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="cursor" aria-hidden="true"><span></span></div>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="Parallax home">
+      <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M4 22C10 8 18 4 22 4s12 4 18 18c-6 14-14 18-18 18S10 36 4 22Z"/><circle cx="22" cy="22" r="6"/></svg>
+      <span>PARALLAX<sup>®</sup></span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#work">Work</a><a href="#services">Capabilities</a><a href="#about">Studio</a>
+    </nav>
+    <a class="header-cta magnetic" href="#contact"><span>Start a project</span><i>↗</i></a>
+    <button class="menu-button" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-meta">
+        <span><i></i> Independent creative technology studio</span>
+        <span>Accra · London · Everywhere</span>
+      </div>
+      <h1 id="hero-title">
+        <span class="hero-line" data-reveal>WE MAKE</span>
+        <span class="hero-line indent" data-reveal>DIGITAL</span>
+        <span class="hero-line final" data-reveal>FEEL <em>ALIVE.</em></span>
+      </h1>
+      <p class="hero-copy" data-reveal>Strategy, design and technology for brands that refuse to stand still.</p>
+      <a class="hero-orbit magnetic" href="#work" aria-label="Explore selected work">
+        <span>EXPLORE<br>SELECTED WORK</span>
+        <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </a>
+      <div class="scroll-cue"><span>Scroll to disturb</span><i></i></div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div><span>DESIGN WITH CONSEQUENCE</span><i>✳</i><span>TECHNOLOGY WITH SOUL</span><i>✳</i><span>IDEAS THAT MOVE</span><i>✳</i><span>DESIGN WITH CONSEQUENCE</span><i>✳</i><span>TECHNOLOGY WITH SOUL</span><i>✳</i><span>IDEAS THAT MOVE</span><i>✳</i></div>
+    </div>
+
+    <section class="manifesto" id="about">
+      <div class="section-tag reveal"><span>01</span> Our belief</div>
+      <p class="manifesto-text reveal">The internet has enough <span>pages.</span><br>We build <em>places</em> people remember.</p>
+      <div class="manifesto-foot reveal">
+        <p>We combine cultural instinct, sharp strategy and expressive technology to make digital work that earns attention.</p>
+        <span class="counter"><strong>17</strong><small>Global launches<br>this year</small></span>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="work-heading reveal">
+        <div class="section-tag"><span>02</span> Selected work</div>
+        <h2>BUILT TO BE<br><em>FELT.</em></h2>
+        <p>Drag to explore</p>
+      </div>
+      <div class="project-rail" tabindex="0" aria-label="Selected projects. Scroll horizontally to explore.">
+        <article class="project project-one" tabindex="0">
+          <div class="project-visual">
+            <div class="project-orb"></div>
+            <div class="project-ui"><small>SONORA / 01</small><strong>SOUND<br>WITHOUT<br>BOUNDARIES</strong><span>▶ PLAY</span></div>
+            <div class="project-number">01</div>
+          </div>
+          <div class="project-info"><h3>Sonora Spatial Audio</h3><span>Brand world · Experience · WebGL</span><i>↗</i></div>
+        </article>
+        <article class="project project-two" tabindex="0">
+          <div class="project-visual">
+            <div class="chrome-form"></div>
+            <div class="project-ui light"><small>FORM / 02</small><strong>FUTURE<br>IN<br>MOTION</strong><span>VIEW CASE</span></div>
+            <div class="project-number">02</div>
+          </div>
+          <div class="project-info"><h3>FORM Automotive</h3><span>Strategy · Digital flagship · Motion</span><i>↗</i></div>
+        </article>
+        <article class="project project-three" tabindex="0">
+          <div class="project-visual">
+            <div class="halo"></div>
+            <div class="project-ui"><small>AYA / 03</small><strong>CARE<br>THAT<br>LISTENS</strong><span>ENTER AYA</span></div>
+            <div class="project-number">03</div>
+          </div>
+          <div class="project-info"><h3>AYA Health Intelligence</h3><span>Product · Identity · AI interaction</span><i>↗</i></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="section-tag reveal"><span>03</span> What we do</div>
+      <div class="services-head reveal"><h2>ONE STUDIO.<br>NO HANDOFFS.</h2><p>From the first uncomfortable question to the final line of code.</p></div>
+      <div class="service-list">
+        <article class="service reveal" data-color="#DFFE04">
+          <span>01</span><h3>Strategy</h3><p>Positioning · Research · Product vision · Creative direction</p><i>↗</i>
+        </article>
+        <article class="service reveal" data-color="#FF5B3D">
+          <span>02</span><h3>Design</h3><p>Identity · Digital products · Experience · Motion systems</p><i>↗</i>
+        </article>
+        <article class="service reveal" data-color="#A98BFF">
+          <span>03</span><h3>Technology</h3><p>Creative development · WebGL · AI · Emerging platforms</p><i>↗</i>
+        </article>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="process-stage">
+        <div class="section-tag"><span>04</span> How we move</div>
+        <div class="process-word"><span>QUESTION</span><span>MAKE</span><span>MOVE</span></div>
+        <div class="process-orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p>Three modes. One continuous creative loop.</p>
+      </div>
+      <div class="process-steps">
+        <article class="reveal"><b>01</b><h3>Question everything.</h3><p>We find the tension, challenge the brief and identify the opportunity worth pursuing.</p></article>
+        <article class="reveal"><b>02</b><h3>Make it tangible.</h3><p>Ideas become prototypes early. We learn by seeing, touching and testing the work.</p></article>
+        <article class="reveal"><b>03</b><h3>Move with intent.</h3><p>We launch, measure and evolve—without losing the energy that made the idea matter.</p></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <canvas id="contact-canvas" aria-hidden="true"></canvas>
+      <span class="contact-label reveal">Have something impossible in mind?</span>
+      <a href="mailto:hello@parallax.studio" class="contact-link magnetic reveal">
+        <span>LET’S MAKE IT</span>
+        <em>REAL.</em>
+        <i>↗</i>
+      </a>
+      <div class="contact-foot">
+        <span>New projects / Q3 2026</span><span>hello@parallax.studio</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo"><svg viewBox="0 0 44 44"><path d="M4 22C10 8 18 4 22 4s12 4 18 18c-6 14-14 18-18 18S10 36 4 22Z"/><circle cx="22" cy="22" r="6"/></svg><span>PARALLAX<sup>®</sup></span></div>
+    <span>© 2026 / All movement reserved</span>
+    <div><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Are.na</a></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
